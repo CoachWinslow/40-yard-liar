@@ -25,6 +25,8 @@ Part of the Coach2Cloud journey — one football coach's transition into cloud e
 - **YOLOv8 (Ultralytics)** — player detection
 - **OpenCV** — video processing, manual position marking, homography math
 - **NumPy** — coordinate transforms
+- **DeepSORT** — evaluated for multi-object tracking; pivoted to manual position marking for tracking accuracy on this MVP
+- **yt-dlp** — game film acquisition
 
 ---
 
