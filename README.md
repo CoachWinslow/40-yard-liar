@@ -17,6 +17,14 @@ Part of the Coach2Cloud journey — one football coach's transition into cloud e
 4. **Calculates** running speed (MPH) from that real-world position data
 5. **Outputs** an annotated video with the player's name and tracking box overlaid on the full play
 
+## Screenshots
+
+**Multi-player detection (YOLOv8):**
+![All-22 detection](images/all22-detection.png)
+
+**Single player tracked and labeled through full run:**
+![T. Roberts tracked](images/single-player-tracking.png)
+
 ---
 
 ## Tech Stack
